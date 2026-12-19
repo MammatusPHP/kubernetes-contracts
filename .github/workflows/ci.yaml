@@ -14,7 +14,7 @@ permissions:
 jobs:
   ci:
     name: Continuous Integration
-    uses: WyriHaximus/github-workflows/.github/workflows/package.yaml@9844cef0f8aa55ee3f1077e0f6ef34b1d300e855 # v1.1.4
+    uses: WyriHaximus/github-workflows/.github/workflows/package.yaml@2053134a684b1a1f23b8329fb767e0e1a6e650b2 # v1.1.5
     with:
       env: "{\"REDIS_DSN\":\"redis://redis:6379/6\"}"
       services: "{\"redis\":{\"image\":\"redis\",\"options\":\"--health-cmd \\\"redis-cli ping\\\" --health-interval 1s --health-timeout 5s --health-retries 50\"}}"
